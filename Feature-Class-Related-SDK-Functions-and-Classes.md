@@ -1,3 +1,5 @@
+Functions are available on the arcpy object. ie. arcpy.CreateDomain_management(...)
+
 ### CreateFeatureclass_management
 Creates an empty feature class in an enterprise or file geodatabase; in a folder it creates a shapefile.
 
