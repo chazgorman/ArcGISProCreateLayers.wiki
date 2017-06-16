@@ -10,6 +10,9 @@ The Symbol class provides access to basic symbol properties and methods.
 
 Link: http://pro.arcgis.com/en/pro-app/arcpy/mapping/symbol-class.htm
 
+### symbol.applySymbolFromGallery
+applySymbolFromGallery provides a mechanism to set a symbol to one that exists in a system or project style gallery.
+
 ### class SimpleRenderer
 The SimpleRenderer class represents a simple renderer that draws all features in a layer with a common symbol.
 
