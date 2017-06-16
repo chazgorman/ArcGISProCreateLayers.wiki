@@ -1,7 +1,7 @@
 An outline of some of the ArcGIS Pro Python SDK classes and functions used as part of this script:
-## Domain Related:
 
-Each of these functions are available on the arcpy object. ie. arcpy.CreateDomain_management(...)
+Functions are available on the arcpy object. ie. arcpy.CreateDomain_management(...)
+
 ### CreateDomain_management
 Creates an attribute domain in the specified workspace.
 
